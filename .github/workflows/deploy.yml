@@ -1,0 +1,58 @@
+name: 發佈部落格到 GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0 # 完整歷史，用來顯示文章建立與修改日期
+      - uses: quartz-community/action@v1
+        with:
+          directory: content
+          configuration: |
+            configuration:
+              pageTitle: 網工班學習歷程
+              locale: zh-TW
+              analytics: null
+              ignorePatterns:
+                - private
+                - templates
+                - raw
+                - .obsidian
+              theme:
+                typography:
+                  header: Noto Sans TC
+                  body: Noto Sans TC
+                  code: IBM Plex Mono
+                colors:
+                  lightMode:
+                    secondary: "#1f6f78"
+                    tertiary: "#e07a3f"
+                  darkMode:
+                    secondary: "#6cc3cc"
+                    tertiary: "#f0a06a"
+
+  deploy:
+    needs: build
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
