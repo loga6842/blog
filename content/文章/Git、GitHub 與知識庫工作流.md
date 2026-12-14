@@ -48,4 +48,6 @@ description: 用 Obsidian 寫筆記、LLM Wiki 整理、Git 推上 GitHub，再�
 
 ## 相關文章
 <!-- 由 LLM 維護，請勿手改 -->
+- [[Git 基本指令與上傳流程]]：補上主題二的 Git 指令
+- [[用 Obsidian 與 GitHub 建立部落格]]：實際建站與發文的步驟
 - [[目錄]]：全部文章與概念的索引
