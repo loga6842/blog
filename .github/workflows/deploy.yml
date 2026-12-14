@@ -34,6 +34,7 @@ jobs:
                 - templates
                 - raw
                 - .obsidian
+                - 更新紀錄.md
               theme:
                 typography:
                   header: Noto Sans TC
