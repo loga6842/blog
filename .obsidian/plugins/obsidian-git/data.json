@@ -1,0 +1,12 @@
+{
+  "commitMessage": "更新筆記：{{date}}",
+  "autoCommitMessage": "自動同步筆記：{{date}}",
+  "commitDateFormat": "YYYY-MM-DD HH:mm",
+  "autoSaveInterval": 10,
+  "autoPushInterval": 0,
+  "autoPullInterval": 10,
+  "autoPullOnBoot": true,
+  "differentIntervalCommitAndPush": false,
+  "pullBeforePush": true,
+  "disablePush": false
+}
