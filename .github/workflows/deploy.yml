@@ -26,7 +26,7 @@ jobs:
           directory: content
           configuration: |
             configuration:
-              pageTitle: 網工班學習歷程
+              pageTitle: loga網工班學習筆記
               locale: zh-TW
               analytics: null
               ignorePatterns:
@@ -42,11 +42,16 @@ jobs:
                   code: IBM Plex Mono
                 colors:
                   lightMode:
-                    secondary: "#1f6f78"
-                    tertiary: "#e07a3f"
+                    light: "#efe7fb"
+                    lightgray: "#dcd0ef"
+                    secondary: "#6a3fa0"
+                    tertiary: "#9a6fd0"
+                    highlight: "rgba(106, 63, 160, 0.12)"
                   darkMode:
-                    secondary: "#6cc3cc"
-                    tertiary: "#f0a06a"
+                    light: "#1e1631"
+                    lightgray: "#3b3054"
+                    secondary: "#c4a8ee"
+                    tertiary: "#a98bd8"
 
   deploy:
     needs: build
