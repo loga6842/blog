@@ -2,3 +2,8 @@
 .obsidian/workspace-mobile.json
 .trash/
 .DS_Store
+
+# 只留在我電腦的資料夾（講義動作 13）
+raw/*
+!raw/README.md
+wiki/
